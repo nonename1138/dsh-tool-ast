@@ -1,6 +1,6 @@
 {
   "name": "@hy-sde-org/dsh-tool-ast",
-  "version": "0.3.0-rc.1.review.3",
+  "version": "0.3.0-rc.1.review.5",
   "description": "The ast_grep (structural code search) and ast_edit (structural rewrite) tools for DeepSeek Harness over the packaged ast-grep native engine — a standalone plugin with no upstream harness changes required.",
   "type": "module",
   "main": "./dist/index.js",
@@ -45,18 +45,18 @@
   },
   "dependencies": {
     "@ast-grep/cli": "0.45.1",
-    "@deepseek-ai/schemastery": "~3.20.2-alpha.3"
+    "@deepseek-ai/schemastery": "~3.20.2-alpha.3 || ~3.21.0"
   },
   "peerDependencies": {
-    "@deepseek-ai/cordis": "~4.2.2-alpha.3",
-    "@deepseek-ai/dsh-fs": "0.4.0-alpha.1",
-    "@deepseek-ai/dsh-llm": "0.4.0-alpha.1",
-    "@deepseek-ai/dsh-sandbox": "0.4.0-alpha.1",
-    "@deepseek-ai/dsh-sandbox-policy": "0.4.0-alpha.1",
-    "@deepseek-ai/dsh-subprocess": "0.4.0-alpha.1",
-    "@deepseek-ai/dsh-system-prompt": "0.4.0-alpha.1",
-    "@deepseek-ai/dsh-timeout": "0.4.0-alpha.1",
-    "@deepseek-ai/dsh-tools": "0.4.0-alpha.1"
+    "@deepseek-ai/cordis": "~4.2.2-alpha.3 || ~4.3.0",
+    "@deepseek-ai/dsh-fs": "0.4.0-alpha.1 || 0.4.0-alpha.2 || 0.4.0-rc.1",
+    "@deepseek-ai/dsh-llm": "0.4.0-alpha.1 || 0.4.0-alpha.2 || 0.4.0-rc.1",
+    "@deepseek-ai/dsh-sandbox": "0.4.0-alpha.1 || 0.4.0-alpha.2 || 0.4.0-rc.1",
+    "@deepseek-ai/dsh-sandbox-policy": "0.4.0-alpha.1 || 0.4.0-alpha.2 || 0.4.0-rc.1",
+    "@deepseek-ai/dsh-subprocess": "0.4.0-alpha.1 || 0.4.0-alpha.2 || 0.4.0-rc.1",
+    "@deepseek-ai/dsh-system-prompt": "0.4.0-alpha.1 || 0.4.0-alpha.2 || 0.4.0-rc.1",
+    "@deepseek-ai/dsh-timeout": "0.4.0-alpha.1 || 0.4.0-alpha.2 || 0.4.0-rc.1",
+    "@deepseek-ai/dsh-tools": "0.4.0-alpha.1 || 0.4.0-alpha.2 || 0.4.0-rc.1"
   },
   "devDependencies": {
     "@deepseek-ai/dsh-session-store": "0.4.0-alpha.1",
